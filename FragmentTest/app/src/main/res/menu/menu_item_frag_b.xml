@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_filter"
+        android:title="menu_list"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:menuCategory="container"
+        android:orderInCategory="100"
+        app:showAsAction="ifRoom">
+
+        <menu>
+            <item
+                android:id="@+id/frag_b_1"
+                android:title="fragmenu4" />
+            <item
+                android:id="@+id/frag_b_2"
+                android:title="fragmenu5" />
+            <item
+                android:id="@+id/frag_b_3"
+                android:title="fragmenu6" />
+        </menu>
+    </item>
+</menu>
